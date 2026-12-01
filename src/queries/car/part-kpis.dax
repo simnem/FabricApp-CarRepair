@@ -1,0 +1,9 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+    'Part'[Part ID],
+    "Repair Rate", [Repair Rate],
+    "Repair Rate PY", [Repair Rate PY],
+    "Repairs", [Repair Count],
+    "Avg Repair Cost", [Avg Repair Cost],
+    "Warranty Claims", [Warranty Claims]
+)
